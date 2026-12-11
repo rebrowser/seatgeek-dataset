@@ -1,6 +1,6 @@
 # SeatGeek Events & Ticket Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--10-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-166.6M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/seatgeek)
+![Updated](https://img.shields.io/badge/updated-2026--12--11-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-172.0M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/seatgeek)
 
 Daily sample of SeatGeek events, ticket listings, performers, and venues with Deal Score ratings, section-level seating, delivery types, and cross-platform IDs.
 
@@ -21,7 +21,7 @@ Daily sample of SeatGeek events with type, taxonomy, venue and performer IDs, sc
 
 
 
-> **15,450** total records from 2025-10-05 to 2026-12-06, **up to 15,450** rows in this sample (100.0% of full dataset).
+> **15,497** total records from 2025-10-05 to 2026-12-06, **up to 15,497** rows in this sample (100.0% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](events/chart-growth.svg)
@@ -36,7 +36,7 @@ Daily sample of SeatGeek events with type, taxonomy, venue and performer IDs, sc
 | `shortName` | `string` | 100% | Short event name (e.g., NLDS: Cubs at Brewers) |
 | `type` | `string` | 100% | Event type (mlb, nba, nhl, nfl, stadium_tours, etc.) |
 | `datetimeUtc` | `datetime` | 100% | Event UTC datetime |
-| `endDatetimeUtc` | `datetime` | 92% | Event end datetime (UTC) |
+| `endDatetimeUtc` | `datetime` | 91% | Event end datetime (UTC) |
 | `dateTbd` | `bool` | 100% | Event date is TBD (to be determined) |
 | `timeTbd` | `bool` | 100% | Event time is TBD |
 | `datetimeTbd` | `bool` | 100% | Event datetime is TBD |
@@ -88,11 +88,11 @@ Daily sample of SeatGeek events with type, taxonomy, venue and performer IDs, sc
 
 | Value | Count | Share |
 | --- | --- | --- |
-| mlb | 6,091 | `████████░░░░░░░░░░░░` 39.4% |
+| mlb | 6,091 | `████████░░░░░░░░░░░░` 39.3% |
 | nhl | 3,066 | `████░░░░░░░░░░░░░░░░` 19.8% |
 | nba | 2,985 | `████░░░░░░░░░░░░░░░░` 19.3% |
 | stadium_tours | 2,462 | `███░░░░░░░░░░░░░░░░░` 15.9% |
-| nfl | 776 | `█░░░░░░░░░░░░░░░░░░░` 5.0% |
+| nfl | 823 | `█░░░░░░░░░░░░░░░░░░░` 5.3% |
 | baseball | 70 | `░░░░░░░░░░░░░░░░░░░░` 0.5% |
 
 </details>
@@ -104,7 +104,7 @@ Daily sample of SeatGeek events with type, taxonomy, venue and performer IDs, sc
 
 | Value | Count | Share |
 | --- | --- | --- |
-| sports | 15,450 | `████████████████████` 100.0% |
+| sports | 15,497 | `████████████████████` 100.0% |
 
 </details>
 
@@ -115,7 +115,7 @@ Daily sample of SeatGeek events with type, taxonomy, venue and performer IDs, sc
 
 | Value | Count | Share |
 | --- | --- | --- |
-| normal | 15,450 | `████████████████████` 100.0% |
+| normal | 15,497 | `████████████████████` 100.0% |
 
 </details>
 
@@ -131,7 +131,7 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 
 
-> **166,555,469** total records from 2025-10-05 to 2026-12-06, **up to 30,000** rows in this sample (0.02% of full dataset).
+> **172,027,544** total records from 2025-10-05 to 2026-12-06, **up to 30,000** rows in this sample (0.02% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](event-listings/chart-growth.svg)
@@ -173,11 +173,11 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 | Value | Count | Share |
 | --- | --- | --- |
-| exchange | 163,414,353 | `████████████████████` 98.1% |
-| marketplace | 1,449,989 | `░░░░░░░░░░░░░░░░░░░░` 0.9% |
-| open | 1,027,761 | `░░░░░░░░░░░░░░░░░░░░` 0.6% |
-| open_marketplace | 595,465 | `░░░░░░░░░░░░░░░░░░░░` 0.4% |
-| fan_to_fan | 67,901 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| exchange | 168,844,456 | `████████████████████` 98.1% |
+| marketplace | 1,450,278 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
+| open | 1,068,030 | `░░░░░░░░░░░░░░░░░░░░` 0.6% |
+| open_marketplace | 596,684 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
+| fan_to_fan | 68,096 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -188,15 +188,15 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 | Value | Count | Share |
 | --- | --- | --- |
-| mobile_transfer | 78,616,601 | `█████████░░░░░░░░░░░` 47.2% |
-| electronic | 63,844,452 | `████████░░░░░░░░░░░░` 38.3% |
-| sg_app | 16,516,129 | `██░░░░░░░░░░░░░░░░░░` 9.9% |
-| seatgeek_app | 7,165,239 | `█░░░░░░░░░░░░░░░░░░░` 4.3% |
-| shipped | 265,589 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
-| pdf | 146,366 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
+| mobile_transfer | 82,831,649 | `██████████░░░░░░░░░░` 48.2% |
+| electronic | 63,844,452 | `███████░░░░░░░░░░░░░` 37.1% |
+| sg_app | 16,516,129 | `██░░░░░░░░░░░░░░░░░░` 9.6% |
+| seatgeek_app | 8,411,762 | `█░░░░░░░░░░░░░░░░░░░` 4.9% |
+| shipped | 266,700 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
+| pdf | 155,652 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 | local | 656 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| local_pickup | 396 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| willcall | 41 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| local_pickup | 502 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| willcall | 42 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -232,7 +232,7 @@ SeatGeek performers including teams, artists, and acts with type, taxonomy, divi
 | `bannerImageUrl` 🔒 | `string` | 100% | Banner image URL |
 | `score` | `float` | 100% | Performer score (0-1 scale) |
 | `popularity` | `float` | 100% | Performer popularity score (raw count) |
-| `homeVenueId` | `float` | 54% | Home venue ID (for teams) |
+| `homeVenueId` | `float` | 55% | Home venue ID (for teams) |
 | `primaryColor` | `string` | 50% | Primary brand color hex (e.g., #0E3386) |
 | `iconicColor` | `string` | 50% | Iconic brand color hex |
 | `isEvent` | `bool` | 100% | Is an event/competition performer (e.g., playoffs, series) |
@@ -345,19 +345,19 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Events
 
 
-[Events with Pricing Data](https://rebrowser.net/products/datasets/seatgeek/events/views/events-with-pricing-data) — 15,383 records
+[Events with Pricing Data](https://rebrowser.net/products/datasets/seatgeek/events/views/events-with-pricing-data) — 15,385 records
 
 ↳ `[{"field":"averagePrice","op":"gt","value":0},{"sort":"averagePrice DESC"}]`
 
-[Sports Events](https://rebrowser.net/products/datasets/seatgeek/events/views/sports-events) — 15,433 records
+[Sports Events](https://rebrowser.net/products/datasets/seatgeek/events/views/sports-events) — 15,497 records
 
 ↳ `[{"field":"taxonomyName","op":"is","value":"sports"},{"sort":"datetimeUtc ASC"}]`
 
-[Events Open for Ticket Sales](https://rebrowser.net/products/datasets/seatgeek/events/views/open-for-sale-events) — 3,218 records
+[Events Open for Ticket Sales](https://rebrowser.net/products/datasets/seatgeek/events/views/open-for-sale-events) — 3,219 records
 
 ↳ `[{"field":"isOpen","op":"isTrue"},{"sort":"datetimeUtc ASC"}]`
 
-[MLB Baseball Events](https://rebrowser.net/products/datasets/seatgeek/events/views/mlb-events) — 6,088 records
+[MLB Baseball Events](https://rebrowser.net/products/datasets/seatgeek/events/views/mlb-events) — 6,090 records
 
 ↳ `[{"field":"type","op":"is","value":"mlb"},{"sort":"datetimeUtc ASC"}]`
 
@@ -373,23 +373,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Event Listings
 
 
-[Listings with Deal Score](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-with-deal-score) — 135,520,026 records
+[Listings with Deal Score](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-with-deal-score) — 136,549,851 records
 
 ↳ `[{"field":"dealScore","op":"gt","value":0},{"sort":"dealScore DESC"}]`
 
-[Best Deal Listings (Deal Score 8+)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/best-deal-listings) — 60,875,227 records
+[Best Deal Listings (Deal Score 8+)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/best-deal-listings) — 61,378,317 records
 
 ↳ `[{"field":"dealScore","op":"gte","value":8},{"sort":"dealScore DESC"}]`
 
-[Listings by Price (Low to High)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-low) — 137,009,766 records
+[Listings by Price (Low to High)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-low) — 138,029,587 records
 
 ↳ `[{"sort":"price ASC"}]`
 
-[Listings by Price (High to Low)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-high) — 137,472,225 records
+[Listings by Price (High to Low)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-high) — 138,234,490 records
 
 ↳ `[{"sort":"price DESC"}]`
 
-[Electronic Delivery Listings](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/electronic-delivery-listings) — 63,844,247 records
+[Electronic Delivery Listings](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/electronic-delivery-listings) — 63,844,229 records
 
 ↳ `[{"field":"deliveryType","op":"is","value":"electronic"},{"sort":"price ASC"}]`
 
@@ -429,7 +429,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Venues
 
 
-[Venues by Capacity](https://rebrowser.net/products/datasets/seatgeek/venues/views/venues-by-capacity) — 129 records
+[Venues by Capacity](https://rebrowser.net/products/datasets/seatgeek/venues/views/venues-by-capacity) — 127 records
 
 ↳ `[{"field":"capacity","op":"gt","value":0},{"sort":"capacity DESC"}]`
 
