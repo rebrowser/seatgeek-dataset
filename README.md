@@ -1,6 +1,6 @@
 # SeatGeek Events & Ticket Listings Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--26-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-168.1M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/seatgeek)
+![Updated](https://img.shields.io/badge/updated-2026--12--27-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-180.6M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/seatgeek)
 
 Daily sample of SeatGeek events, ticket listings, performers, and venues with Deal Score ratings, section-level seating, delivery types, and cross-platform IDs.
 
@@ -131,7 +131,7 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 
 
-> **168,042,193** total records from 2025-10-05 to 2026-12-20, **up to 30,000** rows in this sample (0.02% of full dataset).
+> **180,606,317** total records from 2025-10-05 to 2026-12-27, **up to 30,000** rows in this sample (0.02% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](event-listings/chart-growth.svg)
@@ -150,7 +150,7 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 | `sectionFull` | `string` | 100% | Full section name including tier/level (e.g., Section 101, Club 129, Section 506 WC) |
 | `row` | `string` | 100% | Row within section - can be numeric (1-50+) or letter (a-z, w, h) |
 | `quantity` | `float` | 100% | Number of tickets available in this listing, typically 1-20 |
-| `seats` | `array` | 16% | Specific seat numbers if assigned, empty array if GA/unassigned |
+| `seats` | `array` | 17% | Specific seat numbers if assigned, empty array if GA/unassigned |
 | `inHandDate` | `datetime` | 98% | Date when tickets will be in hand for delivery |
 | `deliveryType` | `string` | 100% | Ticket delivery method: electronic, sg_app, shipped, local |
 | `marketplace` | `string` | 100% | Ticket marketplace/seller: exchange, open_marketplace, marketplace, open, fan_to_fan |
@@ -173,11 +173,11 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 | Value | Count | Share |
 | --- | --- | --- |
-| exchange | 165,156,584 | `████████████████████` 98.3% |
-| marketplace | 1,450,582 | `░░░░░░░░░░░░░░░░░░░░` 0.9% |
-| open | 841,444 | `░░░░░░░░░░░░░░░░░░░░` 0.5% |
-| open_marketplace | 528,483 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
-| fan_to_fan | 65,100 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| exchange | 177,547,165 | `████████████████████` 98.3% |
+| marketplace | 1,453,886 | `░░░░░░░░░░░░░░░░░░░░` 0.8% |
+| open | 948,258 | `░░░░░░░░░░░░░░░░░░░░` 0.5% |
+| open_marketplace | 588,662 | `░░░░░░░░░░░░░░░░░░░░` 0.3% |
+| fan_to_fan | 68,346 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -188,15 +188,15 @@ Daily sample of SeatGeek ticket listings with section, row, quantity, delivery t
 
 | Value | Count | Share |
 | --- | --- | --- |
-| mobile_transfer | 81,623,480 | `██████████░░░░░░░░░░` 48.6% |
-| electronic | 63,844,105 | `████████░░░░░░░░░░░░` 38.0% |
-| sg_app | 16,514,622 | `██░░░░░░░░░░░░░░░░░░` 9.8% |
-| seatgeek_app | 5,639,246 | `█░░░░░░░░░░░░░░░░░░░` 3.4% |
-| shipped | 260,465 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
-| pdf | 159,198 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
+| mobile_transfer | 91,024,341 | `██████████░░░░░░░░░░` 50.4% |
+| electronic | 63,844,105 | `███████░░░░░░░░░░░░░` 35.3% |
+| sg_app | 16,514,622 | `██░░░░░░░░░░░░░░░░░░` 9.1% |
+| seatgeek_app | 8,753,874 | `█░░░░░░░░░░░░░░░░░░░` 4.8% |
+| shipped | 275,132 | `░░░░░░░░░░░░░░░░░░░░` 0.2% |
+| pdf | 193,158 | `░░░░░░░░░░░░░░░░░░░░` 0.1% |
 | local | 656 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| local_pickup | 374 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
-| willcall | 47 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| local_pickup | 380 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
+| willcall | 49 | `░░░░░░░░░░░░░░░░░░░░` 0.0% |
 
 </details>
 
@@ -345,11 +345,11 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Events
 
 
-[Events with Pricing Data](https://rebrowser.net/products/datasets/seatgeek/events/views/events-with-pricing-data) — 15,441 records
+[Events with Pricing Data](https://rebrowser.net/products/datasets/seatgeek/events/views/events-with-pricing-data) — 15,443 records
 
 ↳ `[{"field":"averagePrice","op":"gt","value":0},{"sort":"averagePrice DESC"}]`
 
-[Sports Events](https://rebrowser.net/products/datasets/seatgeek/events/views/sports-events) — 15,497 records
+[Sports Events](https://rebrowser.net/products/datasets/seatgeek/events/views/sports-events) — 15,499 records
 
 ↳ `[{"field":"taxonomyName","op":"is","value":"sports"},{"sort":"datetimeUtc ASC"}]`
 
@@ -373,23 +373,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Event Listings
 
 
-[Listings with Deal Score](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-with-deal-score) — 149,213,958 records
+[Listings with Deal Score](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-with-deal-score) — 150,304,855 records
 
 ↳ `[{"field":"dealScore","op":"gt","value":0},{"sort":"dealScore DESC"}]`
 
-[Best Deal Listings (Deal Score 8+)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/best-deal-listings) — 67,558,730 records
+[Best Deal Listings (Deal Score 8+)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/best-deal-listings) — 68,034,011 records
 
 ↳ `[{"field":"dealScore","op":"gte","value":8},{"sort":"dealScore DESC"}]`
 
-[Listings by Price (Low to High)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-low) — 151,794,344 records
+[Listings by Price (Low to High)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-low) — 152,581,579 records
 
 ↳ `[{"sort":"price ASC"}]`
 
-[Listings by Price (High to Low)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-high) — 150,796,784 records
+[Listings by Price (High to Low)](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/listings-by-price-high) — 151,948,674 records
 
 ↳ `[{"sort":"price DESC"}]`
 
-[Electronic Delivery Listings](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/electronic-delivery-listings) — 63,844,097 records
+[Electronic Delivery Listings](https://rebrowser.net/products/datasets/seatgeek/event-listings/views/electronic-delivery-listings) — 63,844,090 records
 
 ↳ `[{"field":"deliveryType","op":"is","value":"electronic"},{"sort":"price ASC"}]`
 
